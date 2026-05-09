@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YumYum - Register</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo"><i class="fas fa-utensils"></i><span>YumYum</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-lang="home">Home</a></li>
+            <li><a href="recipes.html" data-lang="recipes">Recipes</a></li>
+            <li><a href="meal-planner.html" data-lang="planner">Meal Planner</a></li>
+            <li><a href="contact.html" data-lang="contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fas fa-search" id="searchIcon"></i>
+            <i class="fas fa-moon" id="darkModeBtn"></i>
+            <button class="lang-btn" id="langBtn">EN | عربي</button>
+            <i class="fas fa-bars" id="menuBtn"></i>
+        </div>
+    </div>
+    <div class="search-bar" id="searchBar">
+        <input type="text" data-lang-placeholder="searchPlaceholder" placeholder="Search recipes..." id="searchInput">
+        <button><i class="fas fa-search"></i></button>
+    </div>
+</nav>
+
+<section class="auth-section">
+    <div class="auth-container">
+        <div class="auth-image">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800" alt="Food">
+            <div class="auth-image-overlay">
+                <h2 data-lang="joinYumYum">Join YumYum! 🍽️</h2>
+                <p data-lang="registerDesc">Create an account and start sharing your amazing recipes</p>
+            </div>
+        </div>
+        <div class="auth-form">
+            <div class="auth-form-header">
+                <h2><i class="fas fa-utensils"></i> YumYum</h2>
+                <h3 data-lang="registerTitle">Create a new account</h3>
+            </div>
+            <div class="error-message" id="errorMessage"></div>
+            <div class="form-group">
+                <label for="fullname" data-lang="fullNameReg"><i class="fas fa-user"></i> Full Name</label>
+                <input type="text" id="fullname" data-lang-placeholder="fullNamePlaceholder" placeholder="Enter your full name">
+                <span class="field-error" id="fullnameError"></span>
+            </div>
+            <div class="form-group">
+                <label for="email" data-lang="emailInputLabel"><i class="fas fa-envelope"></i> Email</label>
+                <input type="text" id="email" data-lang-placeholder="emailPlaceholder" placeholder="Enter your email">
+                <span class="field-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+                <label for="password" data-lang="passwordLabel"><i class="fas fa-lock"></i> Password</label>
+                <div class="password-wrapper">
+                    <input type="password" id="password" data-lang-placeholder="passwordPlaceholder" placeholder="Enter your password">
+                    <i class="fas fa-eye" id="togglePassword"></i>
+                </div>
+                <span class="field-error" id="passwordError"></span>
+            </div>
+            <div class="form-group">
+                <label for="confirmPassword" data-lang="confirmPasswordLabel"><i class="fas fa-lock"></i> Confirm Password</label>
+                <div class="password-wrapper">
+                    <input type="password" id="confirmPassword" data-lang-placeholder="confirmPlaceholder" placeholder="Confirm your password">
+                    <i class="fas fa-eye" id="toggleConfirm"></i>
+                </div>
+                <span class="field-error" id="confirmError"></span>
+            </div>
+            <div class="form-group">
+                <label class="remember-me">
+                    <input type="checkbox" id="agreeTerms">
+                    <span data-lang="agreeTerms">I agree to the Terms & Conditions</span>
+                </label>
+                <span class="field-error" id="termsError"></span>
+            </div>
+            <button class="btn-auth" id="registerBtn" data-lang="createAccount"><i class="fas fa-user-plus"></i> Create Account</button>
+            <p class="auth-switch"><span data-lang="alreadyAccount">Already have an account?</span> <a href="login.html" data-lang="loginHere">Login here</a></p>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand"><h3><i class="fas fa-utensils"></i> YumYum</h3><p>Discover and share amazing recipes from around the world</p></div>
+            <div class="footer-links"><h4 data-lang="quickLinks">Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="recipes.html">Recipes</a></li><li><a href="meal-planner.html">Meal Planner</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+            <div class="footer-social"><h4 data-lang="followUs">Follow Us</h4><div class="social-icons"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-tiktok"></i></a></div></div>
+        </div>
+        <div class="footer-bottom"><p data-lang="copyright">&copy; 2025 YumYum Recipes. All Rights Reserved.</p></div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/language.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

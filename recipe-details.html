@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YumYum - Recipe Details</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Plyr CSS -->
+    <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+</head>
+<body>
+
+<!-- ====== NAVBAR ====== -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+            <i class="fas fa-utensils"></i>
+            <span>YumYum</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-lang="home">Home</a></li>
+            <li><a href="recipes.html" data-lang="recipes">Recipes</a></li>
+            <li><a href="meal-planner.html" data-lang="planner">Meal Planner</a></li>
+            <li><a href="contact.html" data-lang="contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fas fa-search" id="searchIcon"></i>
+            <i class="fas fa-moon" id="darkModeBtn"></i>
+            <button class="lang-btn" id="langBtn">EN | عربي</button>
+            <a href="login.html" class="btn-login" data-lang="login">Login</a>
+            <i class="fas fa-bars" id="menuBtn"></i>
+        </div>
+    </div>
+    <div class="search-bar" id="searchBar">
+        <input type="text" data-lang-placeholder="searchPlaceholder" placeholder="Search recipes..." id="searchInput">
+        <button><i class="fas fa-search"></i></button>
+    </div>
+</nav>
+
+<!-- ====== RECIPE HERO ====== -->
+<section class="recipe-hero" id="recipeHero">
+    <img id="heroImage" src="" alt="">
+    <div class="recipe-hero-overlay">
+        <div class="container">
+            <span class="card-badge" id="recipeBadge">Italian</span>
+            <h1 id="recipeTitle">Margherita Pizza</h1>
+            <div class="recipe-meta" id="recipeMeta">
+                <span><i class="fas fa-clock"></i> <span id="recipeTime">30</span> min</span>
+                <span><i class="fas fa-fire"></i> <span id="recipeCalories">320</span> cal</span>
+                <span><i class="fas fa-user"></i> <span id="recipeServings">4</span> servings</span>
+                <span>⭐ <span id="recipeRating">4.8</span></span>
+            </div>
+            <i class="fas fa-heart recipe-fav" id="recipeFav"></i>
+        </div>
+    </div>
+</section>
+
+<!-- ====== RECIPE CONTENT ====== -->
+<section class="recipe-content">
+    <div class="container">
+        <div class="recipe-layout">
+            <div class="recipe-main">
+                <!-- فيديو الوصفة -->
+                <div class="recipe-video">
+                    <h2 data-lang="recipeVideo"><i class="fas fa-play-circle"></i> Recipe Video</h2>
+                    <div class="video-container" id="recipeVideoContainer">
+                        <div id="player" data-plyr-provider="youtube" data-plyr-embed-id="" style="position:absolute; top:0; left:0; width:100%; height:100%;"></div>
+                    </div>
+                    <div id="videoErrorMsg" style="color:#e74c3c; text-align:center; padding:15px; display:none;">⚠️ Video not available or invalid link.</div>
+                </div>
+
+                <!-- طريقة التحضير -->
+                <div class="recipe-steps" id="recipeStepsContainer">
+                    <h2 data-lang="instructions"><i class="fas fa-list-ol"></i> Instructions</h2>
+                    <!-- Steps will be injected here -->
+                </div>
+
+                <!-- التقييمات -->
+                <div class="recipe-reviews">
+                    <h2 data-lang="reviews"><i class="fas fa-star"></i> Reviews</h2>
+                    <div class="review-form">
+                        <h3 data-lang="leaveReview">Leave a Review</h3>
+                        <div class="star-rating" id="starRating">
+                            <i class="fas fa-star" data-rating="1"></i>
+                            <i class="fas fa-star" data-rating="2"></i>
+                            <i class="fas fa-star" data-rating="3"></i>
+                            <i class="fas fa-star" data-rating="4"></i>
+                            <i class="fas fa-star" data-rating="5"></i>
+                        </div>
+                        <textarea id="reviewText" placeholder="Write your review here..."></textarea>
+                        <button class="btn-submit" id="submitReview" data-lang="submitReview">Submit Review</button>
+                    </div>
+                    <div class="reviews-list" id="reviewsList">
+                        <div class="review-item">
+                            <div class="review-header">
+                                <strong data-lang="review1_name">Sarah M.</strong>
+                                <span class="review-stars">⭐⭐⭐⭐⭐</span>
+                            </div>
+                            <p data-lang="review1_text">Amazing recipe! My family loved it. Will definitely make it again.</p>
+                        </div>
+                        <div class="review-item">
+                            <div class="review-header">
+                                <strong data-lang="review2_name">John D.</strong>
+                                <span class="review-stars">⭐⭐⭐⭐</span>
+                            </div>
+                            <p data-lang="review2_text">Great pizza! The crust was perfect and crispy.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الجانب الأيمن -->
+            <div class="recipe-sidebar">
+                <div class="servings-calculator">
+                    <h3 data-lang="servings"><i class="fas fa-users"></i> Servings</h3>
+                    <div class="servings-control">
+                        <button id="decreaseBtn">➖</button>
+                        <span id="servingsCount">4</span>
+                        <button id="increaseBtn">➕</button>
+                    </div>
+                </div>
+                <div class="ingredients-box">
+                    <h3 data-lang="ingredients"><i class="fas fa-shopping-basket"></i> Ingredients</h3>
+                    <ul id="ingredientsList">
+                        <!-- Dynamic ingredients will be injected here -->
+                    </ul>
+                </div>
+                <div class="nutrition-box">
+                    <h3 data-lang="nutritionInfo"><i class="fas fa-heartbeat"></i> Nutrition Info</h3>
+                    <table class="nutrition-table" id="nutritionTable">
+                        <thead>
+                            <tr><th data-lang="nutrient">Nutrient</th><th data-lang="amount">Amount</th></tr>
+                        </thead>
+                        <tbody id="nutritionBody">
+                            <!-- Dynamic nutrition will be injected here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><i class="fas fa-utensils"></i> YumYum</h3>
+                <p>Discover and share amazing recipes from around the world</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-lang="quickLinks">Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="meal-planner.html">Meal Planner</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4 data-lang="followUs">Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-lang="copyright">&copy; 2025 YumYum Recipes. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Plyr JS -->
+<script src="https://cdn.plyr.io/3.7.8/plyr.js"></script>
+<script src="js/main.js"></script>
+<script src="js/recipes.js"></script>
+<script src="js/language.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

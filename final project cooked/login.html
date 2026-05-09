@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YumYum - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo"><i class="fas fa-utensils"></i><span>YumYum</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-lang="home">Home</a></li>
+            <li><a href="recipes.html" data-lang="recipes">Recipes</a></li>
+            <li><a href="meal-planner.html" data-lang="planner">Meal Planner</a></li>
+            <li><a href="contact.html" data-lang="contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fas fa-search" id="searchIcon"></i>
+            <i class="fas fa-moon" id="darkModeBtn"></i>
+            <button class="lang-btn" id="langBtn">EN | عربي</button>
+            <i class="fas fa-bars" id="menuBtn"></i>
+        </div>
+    </div>
+    <div class="search-bar" id="searchBar">
+        <input type="text" data-lang-placeholder="searchPlaceholder" placeholder="Search recipes..." id="searchInput">
+        <button><i class="fas fa-search"></i></button>
+    </div>
+</nav>
+
+<section class="auth-section">
+    <div class="auth-container">
+        <div class="auth-image">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800" alt="Food">
+            <div class="auth-image-overlay">
+                <h2 data-lang="welcomeBack">Welcome Back! 👋</h2>
+                <p data-lang="loginDesc">Login to access your favorite recipes and meal plans</p>
+            </div>
+        </div>
+        <div class="auth-form">
+            <div class="auth-form-header">
+                <h2><i class="fas fa-utensils"></i> YumYum</h2>
+                <h3 data-lang="loginTitle">Login to your account</h3>
+            </div>
+            <div class="error-message" id="errorMessage"></div>
+            <div class="form-group">
+                <label for="email" data-lang="emailInputLabel"><i class="fas fa-envelope"></i> Email</label>
+                <input type="text" id="email" data-lang-placeholder="emailPlaceholder" placeholder="Enter your email">
+                <span class="field-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+                <label for="password" data-lang="passwordLabel"><i class="fas fa-lock"></i> Password</label>
+                <div class="password-wrapper">
+                    <input type="password" id="password" data-lang-placeholder="passwordPlaceholder" placeholder="Enter your password">
+                    <i class="fas fa-eye" id="togglePassword"></i>
+                </div>
+                <span class="field-error" id="passwordError"></span>
+            </div>
+            <div class="form-options">
+                <label class="remember-me"><input type="checkbox" id="rememberMe"> <span data-lang="rememberMe">Remember me</span></label>
+                <a href="#" class="forgot-password" data-lang="forgotPassword">Forgot Password?</a>
+            </div>
+            <button class="btn-auth" id="loginBtn" data-lang="loginBtn"><i class="fas fa-sign-in-alt"></i> Login</button>
+            <div class="auth-divider"><span data-lang="or">or</span></div>
+            <div class="social-login">
+                <button class="btn-google"><i class="fab fa-google"></i> <span data-lang="googleLogin">Continue with Google</span></button>
+                <button class="btn-facebook"><i class="fab fa-facebook"></i> <span data-lang="facebookLogin">Continue with Facebook</span></button>
+            </div>
+            <p class="auth-switch"><span data-lang="noAccount">Don't have an account?</span> <a href="register.html" data-lang="registerNow">Register now</a></p>
+        </div>
+    </div>
+</section>
+
+<script src="js/main.js"></script>
+<script src="js/language.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

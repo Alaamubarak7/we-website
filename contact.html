@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YumYum - Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo"><i class="fas fa-utensils"></i><span>YumYum</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-lang="home">Home</a></li>
+            <li><a href="recipes.html" data-lang="recipes">Recipes</a></li>
+            <li><a href="meal-planner.html" data-lang="planner">Meal Planner</a></li>
+            <li><a href="contact.html" data-lang="contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fas fa-search" id="searchIcon"></i>
+            <i class="fas fa-moon" id="darkModeBtn"></i>
+            <button class="lang-btn" id="langBtn">EN | عربي</button>
+            <a href="login.html" class="btn-login" data-lang="login">Login</a>
+            <i class="fas fa-bars" id="menuBtn"></i>
+        </div>
+    </div>
+    <div class="search-bar" id="searchBar">
+        <input type="text" data-lang-placeholder="searchPlaceholder" placeholder="Search recipes..." id="searchInput">
+        <button><i class="fas fa-search"></i></button>
+    </div>
+</nav>
+
+<section class="page-header">
+    <div class="container">
+        <h1 data-lang="contactTitle">Contact Us</h1>
+        <p data-lang="contactSubtitle">We'd love to hear from you!</p>
+    </div>
+</section>
+
+<section class="contact-section">
+    <div class="container">
+        <div class="contact-layout">
+            <div class="contact-info">
+                <h2 data-lang="getInTouch">Get In Touch</h2>
+                <p class="contact-desc" data-lang="contactDesc">Have a question or want to share a recipe? We're here to help!</p>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="info-text">
+                        <h4 data-lang="address">Address</h4>
+                        <p data-lang="addressText">123 Food Street, Cairo, Egypt</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="info-text">
+                        <h4 data-lang="emailLabel">Email</h4>
+                        <p data-lang="emailText">hello@yumyum.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone"></i></div>
+                    <div class="info-text">
+                        <h4 data-lang="phone">Phone</h4>
+                        <p data-lang="phoneText">+20 123 456 7890</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-clock"></i></div>
+                    <div class="info-text">
+                        <h4 data-lang="workingHours">Working Hours</h4>
+                        <p data-lang="workingHoursText">Mon - Fri: 9AM - 6PM</p>
+                    </div>
+                </div>
+                <div class="contact-social">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="contact-form-box">
+                <h2 data-lang="sendMessage">Send a Message</h2>
+                <div class="form-group">
+                    <label data-lang="fullNameLabel"><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" id="contactName" data-lang-placeholder="namePlaceholder" placeholder="Enter your name">
+                    <span class="field-error" id="contactNameError"></span>
+                </div>
+                <div class="form-group">
+                    <label data-lang="emailInputLabel"><i class="fas fa-envelope"></i> Email</label>
+                    <input type="text" id="contactEmail" data-lang-placeholder="emailPlaceholder" placeholder="Enter your email">
+                    <span class="field-error" id="contactEmailError"></span>
+                </div>
+                <div class="form-group">
+                    <label data-lang="subjectLabel"><i class="fas fa-tag"></i> Subject</label>
+                    <input type="text" id="contactSubject" data-lang-placeholder="subjectPlaceholder" placeholder="Enter subject">
+                    <span class="field-error" id="contactSubjectError"></span>
+                </div>
+                <div class="form-group">
+                    <label data-lang="messageLabel"><i class="fas fa-comment"></i> Message</label>
+                    <textarea id="contactMessage" data-lang-placeholder="messagePlaceholder" placeholder="Write your message here..." rows="5"></textarea>
+                    <span class="field-error" id="contactMessageError"></span>
+                </div>
+                <button class="btn-auth" id="contactBtn" data-lang="sendBtn"><i class="fas fa-paper-plane"></i> Send Message</button>
+                <div class="success-message" id="successMessage" data-lang="successMessage">✅ Your message has been sent successfully!</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand"><h3><i class="fas fa-utensils"></i> YumYum</h3><p>Discover and share amazing recipes from around the world</p></div>
+            <div class="footer-links"><h4 data-lang="quickLinks">Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="recipes.html">Recipes</a></li><li><a href="meal-planner.html">Meal Planner</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+            <div class="footer-social"><h4 data-lang="followUs">Follow Us</h4><div class="social-icons"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-tiktok"></i></a></div></div>
+        </div>
+        <div class="footer-bottom"><p data-lang="copyright">&copy; 2025 YumYum Recipes. All Rights Reserved.</p></div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/language.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

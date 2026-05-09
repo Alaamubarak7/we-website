@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YumYum - Recipes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ====== NAVBAR ====== -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+            <i class="fas fa-utensils"></i>
+            <span>YumYum</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-lang="home">Home</a></li>
+            <li><a href="recipes.html" data-lang="recipes">Recipes</a></li>
+            <li><a href="meal-planner.html" data-lang="planner">Meal Planner</a></li>
+            <li><a href="contact.html" data-lang="contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fas fa-search" id="searchIcon"></i>
+            <i class="fas fa-moon" id="darkModeBtn"></i>
+            <button class="lang-btn" id="langBtn">EN | عربي</button>
+            <a href="login.html" class="btn-login" data-lang="login">Login</a>
+            <i class="fas fa-bars" id="menuBtn"></i>
+        </div>
+    </div>
+    <div class="search-bar" id="searchBar">
+        <input type="text" data-lang-placeholder="searchPlaceholder" placeholder="Search recipes..." id="searchInput">
+        <button><i class="fas fa-search"></i></button>
+    </div>
+</nav>
+
+<!-- ====== PAGE HEADER ====== -->
+<section class="page-header">
+    <div class="container">
+        <h1 data-lang="recipes">Recipes</h1>
+        <p data-lang="recipesSubtitle">Explore our collection of delicious recipes</p>
+    </div>
+</section>
+
+<!-- ====== FILTER BAR ====== -->
+<section class="filter-section">
+    <div class="container">
+        <div class="filter-bar">
+            <select id="categoryFilter">
+                <option value="all" data-lang="allCategories">All Categories</option>
+                <option value="italian" data-lang="italian">Italian</option>
+                <option value="japanese" data-lang="japanese">Japanese</option>
+                <option value="healthy" data-lang="healthy">Healthy</option>
+                <option value="desserts" data-lang="desserts">Desserts</option>
+                <option value="american" data-lang="american">American</option>
+                <option value="asian" data-lang="asian">Asian</option>
+            </select>
+            <select id="timeFilter">
+                <option value="all" data-lang="allTimes">All Times</option>
+                <option value="15" data-lang="under15">Under 15 min</option>
+                <option value="30" data-lang="under30">Under 30 min</option>
+                <option value="60" data-lang="under60">Under 60 min</option>
+            </select>
+            <div class="view-btns">
+                <button id="gridView" class="active"><i class="fas fa-th"></i></button>
+                <button id="listView"><i class="fas fa-list"></i></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== RECIPES GRID ====== -->
+<section class="recipes-section">
+    <div class="container">
+        <div class="recipes-grid" id="recipesContainer">
+            <!-- Card 1 -->
+            <div class="recipe-card" data-category="italian" data-time="30" data-video="https://www.youtube.com/watch?v=vcfNpDtVqOw">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400" alt="Pizza">
+                    <span class="card-badge">Italian</span>
+                    <i class="fas fa-heart card-fav"></i>
+                </div>
+                <div class="card-body">
+                    <h3>Margherita Pizza</h3>
+                    <p>Classic Italian pizza with tomato and mozzarella</p>
+                    <div class="card-info">
+                        <span><i class="fas fa-clock"></i> 30 min</span>
+                        <span><i class="fas fa-fire"></i> 320 cal</span>
+                        <span>⭐ 4.8</span>
+                    </div>
+                    <a href="recipe-details.html?video=https://www.youtube.com/watch?v=vcfNpDtVqOw" class="btn-card" data-lang="viewRecipe">View Recipe</a>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="recipe-card" data-category="healthy" data-time="15" data-video="https://youtu.be/jh43NWgSd1s">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400" alt="Salad">
+                    <span class="card-badge">Healthy</span>
+                    <i class="fas fa-heart card-fav"></i>
+                </div>
+                <div class="card-body">
+                    <h3>Fresh Garden Salad</h3>
+                    <p>Light and healthy salad with fresh vegetables</p>
+                    <div class="card-info">
+                        <span><i class="fas fa-clock"></i> 15 min</span>
+                        <span><i class="fas fa-fire"></i> 150 cal</span>
+                        <span>⭐ 4.5</span>
+                    </div>
+                    <a href="recipe-details.html?video=https://youtu.be/jh43NWgSd1s" class="btn-card" data-lang="viewRecipe">View Recipe</a>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="recipe-card" data-category="american" data-time="25" data-video="https://youtu.be/foD42-73wdI">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger">
+                    <span class="card-badge">American</span>
+                    <i class="fas fa-heart card-fav"></i>
+                </div>
+                <div class="card-body">
+                    <h3>Classic Burger</h3>
+                    <p>Juicy beef burger with special sauce</p>
+                    <div class="card-info">
+                        <span><i class="fas fa-clock"></i> 25 min</span>
+                        <span><i class="fas fa-fire"></i> 550 cal</span>
+                        <span>⭐ 4.7</span>
+                    </div>
+                    <a href="recipe-details.html?video=https://youtu.be/foD42-73wdI" class="btn-card" data-lang="viewRecipe">View Recipe</a>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="recipe-card" data-category="japanese" data-time="45" data-video="https://youtu.be/7e-LcvK56Z8">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=400" alt="Sushi">
+                    <span class="card-badge">Japanese</span>
+                    <i class="fas fa-heart card-fav"></i>
+                </div>
+                <div class="card-body">
+                    <h3>Salmon Sushi Roll</h3>
+                    <p>Fresh salmon sushi with avocado and cucumber</p>
+                    <div class="card-info">
+                        <span><i class="fas fa-clock"></i> 45 min</span>
+                        <span><i class="fas fa-fire"></i> 280 cal</span>
+                        <span>⭐ 4.9</span>
+                    </div>
+                    <a href="recipe-details.html?video=https://youtu.be/7e-LcvK56Z8" class="btn-card" data-lang="viewRecipe">View Recipe</a>
+                </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="recipe-card" data-category="desserts" data-time="60" data-video="https://youtu.be/xwKGZS3EE7Q">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400" alt="Cake">
+                    <span class="card-badge">Desserts</span>
+                    <i class="fas fa-heart card-fav"></i>
+                </div>
+                <div class="card-body">
+                    <h3>Chocolate Cake</h3>
+                    <p>Rich and moist chocolate cake with ganache</p>
+                    <div class="card-info">
+                        <span><i class="fas fa-clock"></i> 60 min</span>
+                        <span><i class="fas fa-fire"></i> 450 cal</span>
+                        <span>⭐ 4.6</span>
+                    </div>
+                    <a href="recipe-details.html?video=https://youtu.be/xwKGZS3EE7Q" class="btn-card" data-lang="viewRecipe">View Recipe</a>
+                </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="recipe-card" data-category="asian" data-time="20" data-video="https://youtu.be/70vfRls1vqA">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400" alt="Noodles">
+                    <span class="card-badge">Asian</span>
+                    <i class="fas fa-heart card-fav"></i>
+                </div>
+                <div class="card-body">
+                    <h3>Pad Thai Noodles</h3>
+                    <p>Classic Thai noodles with shrimp and peanuts</p>
+                    <div class="card-info">
+                        <span><i class="fas fa-clock"></i> 20 min</span>
+                        <span><i class="fas fa-fire"></i> 380 cal</span>
+                        <span>⭐ 4.7</span>
+                    </div>
+                    <a href="recipe-details.html?video=https://youtu.be/70vfRls1vqA" class="btn-card" data-lang="viewRecipe">View Recipe</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><i class="fas fa-utensils"></i> YumYum</h3>
+                <p>Discover and share amazing recipes from around the world</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-lang="quickLinks">Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="meal-planner.html">Meal Planner</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4 data-lang="followUs">Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-lang="copyright">&copy; 2025 YumYum Recipes. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/recipes.js"></script>
+<script src="js/language.js"></script>
+</body>
+</html>

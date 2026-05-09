@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YumYum Recipes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ====== NAVBAR ====== -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+            <i class="fas fa-utensils"></i>
+            <span>YumYum</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-lang="home">Home</a></li>
+            <li><a href="recipes.html" data-lang="recipes">Recipes</a></li>
+            <li><a href="meal-planner.html" data-lang="planner">Meal Planner</a></li>
+            <li><a href="contact.html" data-lang="contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fas fa-search" id="searchIcon"></i>
+            <i class="fas fa-moon" id="darkModeBtn"></i>
+            <button class="lang-btn" id="langBtn">EN | عربي</button>
+            <a href="login.html" class="btn-login" data-lang="login">Login</a>
+            <i class="fas fa-bars" id="menuBtn"></i>
+        </div>
+    </div>
+    <div class="search-bar" id="searchBar">
+        <input type="text" data-lang-placeholder="searchPlaceholder" placeholder="Search recipes..." id="searchInput">
+        <button><i class="fas fa-search"></i></button>
+    </div>
+</nav>
+
+<!-- ====== HERO SECTION ====== -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1 class="hero-title" data-lang="heroTitle">Discover Delicious Recipes 🍽️</h1>
+        <p class="hero-subtitle" data-lang="heroSubtitle">Cook amazing meals with step-by-step guides</p>
+        <a href="recipes.html" class="btn-hero" data-lang="exploreBtn">Explore Recipes</a>
+    </div>
+</section>
+
+<!-- ====== CATEGORIES SECTION ====== -->
+<section class="categories">
+    <div class="container">
+        <h2 class="section-title" data-lang="categoriesTitle">Categories</h2>
+        <div class="categories-grid">
+            <div class="category-card" onclick="window.location.href='recipes.html?category=italian'">
+                <span>🍕</span>
+                <p data-lang="italian">Italian</p>
+            </div>
+            <div class="category-card" onclick="window.location.href='recipes.html?category=japanese'">
+                <span>🍣</span>
+                <p data-lang="japanese">Japanese</p>
+            </div>
+            <div class="category-card" onclick="window.location.href='recipes.html?category=healthy'">
+                <span>🥗</span>
+                <p data-lang="healthy">Healthy</p>
+            </div>
+            <div class="category-card" onclick="window.location.href='recipes.html?category=desserts'">
+                <span>🍰</span>
+                <p data-lang="desserts">Desserts</p>
+            </div>
+            <div class="category-card" onclick="window.location.href='recipes.html?category=american'">
+                <span>🍔</span>
+                <p data-lang="american">American</p>
+            </div>
+            <div class="category-card" onclick="window.location.href='recipes.html?category=asian'">
+                <span>🍜</span>
+                <p data-lang="asian">Asian</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== FEATURED RECIPES ====== -->
+<section class="featured-recipes">
+    <div class="container">
+        <h2 class="section-title" data-lang="featuredTitle">Featured Recipes</h2>
+        <div class="recipes-grid" id="featuredGrid">
+            <!-- Recipe Card 1 -->
+            <div class="recipe-card" data-category="italian" data-time="30" data-video="https://www.youtube.com/watch?v=vcfNpDtVqOw">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400" alt="Pizza">
+                    <span class="card-badge">Italian</span>
+                    <i class="fas fa-heart card-fav" title="Add to Favorites"></i>
+                </div>
+                <div class="card-body">
+                    <h3>Margherita Pizza</h3>
+                    <p>Classic Italian pizza with tomato and mozzarella</p>
+                    <div class="card-info">
+                        <span><i class="fas fa-clock"></i> 30 min</span>
+                        <span><i class="fas fa-fire"></i> 320 cal</span>
+                        <span>⭐ 4.8</span>
+                    </div>
+                    <a href="recipe-details.html?video=https://www.youtube.com/watch?v=vcfNpDtVqOw" class="btn-card" data-lang="viewRecipe">View Recipe</a>
+                </div>
+            </div>
+            <!-- Recipe Card 2 -->
+            <div class="recipe-card" data-category="healthy" data-time="15" data-video="https://youtu.be/jh43NWgSd1s">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400" alt="Salad">
+                    <span class="card-badge">Healthy</span>
+                    <i class="fas fa-heart card-fav" title="Add to Favorites"></i>
+                </div>
+                <div class="card-body">
+                    <h3>Fresh Garden Salad</h3>
+                    <p>Light and healthy salad with fresh vegetables</p>
+                    <div class="card-info">
+                        <span><i class="fas fa-clock"></i> 15 min</span>
+                        <span><i class="fas fa-fire"></i> 150 cal</span>
+                        <span>⭐ 4.5</span>
+                    </div>
+                    <a href="recipe-details.html?video=https://youtu.be/jh43NWgSd1s" class="btn-card" data-lang="viewRecipe">View Recipe</a>
+                </div>
+            </div>
+            <!-- Recipe Card 3 -->
+            <div class="recipe-card" data-category="american" data-time="25" data-video="https://youtu.be/foD42-73wdI">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger">
+                    <span class="card-badge">American</span>
+                    <i class="fas fa-heart card-fav" title="Add to Favorites"></i>
+                </div>
+                <div class="card-body">
+                    <h3>Classic Burger</h3>
+                    <p>Juicy beef burger with special sauce</p>
+                    <div class="card-info">
+                        <span><i class="fas fa-clock"></i> 25 min</span>
+                        <span><i class="fas fa-fire"></i> 550 cal</span>
+                        <span>⭐ 4.7</span>
+                    </div>
+                    <a href="recipe-details.html?video=https://youtu.be/foD42-73wdI" class="btn-card" data-lang="viewRecipe">View Recipe</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><i class="fas fa-utensils"></i> YumYum</h3>
+                <p>Discover and share amazing recipes from around the world</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-lang="quickLinks">Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="meal-planner.html">Meal Planner</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4 data-lang="followUs">Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-lang="copyright">&copy; 2025 YumYum Recipes. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/recipes.js"></script>
+<script src="js/language.js"></script>
+</body>
+</html>
